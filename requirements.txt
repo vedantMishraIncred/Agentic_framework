@@ -1,0 +1,7 @@
+langgraph
+langchain-core
+google-genai
+databricks-sql-connector
+pandas
+numpy
+python-dotenv
